@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: April 13, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 GPU implementation of the **histogram-based** stage of HDR tone mapping, written in CUDA. Given the _log-luminance_ of an image, it computes the cumulative distribution function (CDF) used to remap luminance values.
